@@ -3,15 +3,6 @@
 Webカメラの顔認識でVRMモデルを動かす、ブラウザ完結型のトラッキングツールです。
 カメラ映像と顔認識データは外部へ送信されず、すべてブラウザ内で処理されます。
 
-## GitHub Pagesで公開する手順
-
-1. GitHubで新しいリポジトリを作成する（例：`vrm-tracker-studio`）
-2. このフォルダの中身（`index.html`、`css/`、`js/`、`LICENSES.md`、`.nojekyll`）をリポジトリのルートに置いてpushする
-3. リポジトリの **Settings → Pages** を開く
-4. **Build and deployment** の **Source** を `Deploy from a branch` にする
-5. **Branch** を `main` / `(root)` にして **Save**
-6. 数分後に `https://<ユーザー名>.github.io/<リポジトリ名>/` で公開される
-
 ```bash
 cd vrm-tracker-studio
 git init
